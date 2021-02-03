@@ -1,6 +1,4 @@
 Welcome to the filecoin-knowledge wiki!
-# filecoin-knowledge
-some knwoledge of filecoin
 
 [目录](https://github.com/ipfs-zcsl/filecoin-knowledge/wiki/%E7%9B%AE%E5%BD%95)
 ### 参考书籍
