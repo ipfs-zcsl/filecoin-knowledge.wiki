@@ -2,7 +2,7 @@ Welcome to the filecoin-knowledge wiki!
 # filecoin-knowledge
 some knwoledge of filecoin
 
-[目录](ebook/SUMMARY.md)
+[目录](https://github.com/ipfs-zcsl/filecoin-knowledge/wiki/%E7%9B%AE%E5%BD%95)
 ### 参考书籍
 [《IPFS与Filecoin 从入门到精通》](https://github.com/xipfs/IPFS-Internals)  
 [《Markdown 教程》](https://www.runoob.com/markdown/md-tutorial.html)
