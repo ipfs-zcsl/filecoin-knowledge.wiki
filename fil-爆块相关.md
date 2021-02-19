@@ -10,3 +10,4 @@
  	`// Reduce the payable reward by the penalty.  `  
  	`rewardPayable := big.Sub(totalReward, penalty)  `  
 
+        获得奖励=本轮奖励*wincount/5+gas奖励-处罚
